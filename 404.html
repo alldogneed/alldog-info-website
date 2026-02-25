@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllDog - הדף לא נמצא (404)</title>
+    <meta name="description" content="הדף שחיפשתם לא נמצא. חזרו לדף הבית של AllDog.">
+    <meta name="robots" content="noindex, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AllDog - הדף לא נמצא">
+    <meta property="og:description" content="הדף שחיפשתם לא נמצא. חזרו לדף הבית של AllDog.">
+    <meta property="og:image" content="https://www.alldog.co.il/images/og-image.jpg">
+    <meta property="og:site_name" content="AllDog">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Poppins:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo"><span class="logo-icon">🐾</span><span>AllDog</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">בית</a></li>
+                <li>
+                    <a href="#" class="dropdown-toggle" data-i18n="nav_dog_info">מידע על כלבים <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-dropdown">
+                        <li><a href="breeds.html" data-i18n="nav_breeds">גזעי כלבים</a></li>
+                        <li><a href="care.html" data-i18n="nav_care">טיפול בכלבים</a></li>
+                        <li><a href="puppy-guide.html" data-i18n="nav_puppy_guide">מדריך לגורים</a></li>
+                        <li><a href="senior-dogs.html" data-i18n="nav_senior_dogs">כלבים מבוגרים</a></li>
+                        <li><a href="faq.html" data-i18n="nav_faq">שאלות נפוצות</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#" class="dropdown-toggle" data-i18n="nav_training_menu">אילוף <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-dropdown">
+                        <li><a href="training.html" data-i18n="nav_training">מדריך אילוף</a></li>
+                        <li><a href="behavior-problems.html" data-i18n="nav_behavior">בעיות התנהגות</a></li>
+                    </ul>
+                </li>
+                <li><a href="blog.html" data-i18n="nav_blog">בלוג</a></li>
+                <li><a href="gallery.html" data-i18n="nav_gallery">גלריה</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">צור קשר</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language"><span>EN</span></button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="error-page">
+        <div class="container">
+            <div class="error-content">
+                <div class="error-emoji">🐕‍🦺</div>
+                <h1 data-i18n="error_title">אופס! הדף לא נמצא</h1>
+                <p class="error-code">404</p>
+                <p class="error-message" data-i18n="error_message">נראה שהכלב שלנו רץ עם הדף הזה... לא מצליחים למצוא את מה שחיפשתם.</p>
+                <a href="index.html" class="btn btn-primary" data-i18n="error_back">חזרה לדף הבית</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container">
+            <h2 class="section-title" data-i18n="related_title">נושאים קשורים</h2>
+            <div class="related-grid">
+                <a href="training.html" class="related-card">
+                    <span class="related-icon">🎓</span>
+                    <div>
+                        <h4 data-i18n="related_training">מדריך אילוף</h4>
+                        <p data-i18n="related_training_desc">כל מה שצריך לדעת על אילוף כלבים</p>
+                    </div>
+                </a>
+                <a href="breeds.html" class="related-card">
+                    <span class="related-icon">🐕</span>
+                    <div>
+                        <h4 data-i18n="related_breeds">גזעי כלבים</h4>
+                        <p data-i18n="related_breeds_desc">מידע על גזעים פופולריים</p>
+                    </div>
+                </a>
+                <a href="care.html" class="related-card">
+                    <span class="related-icon">💊</span>
+                    <div>
+                        <h4 data-i18n="related_care">טיפול בכלבים</h4>
+                        <p data-i18n="related_care_desc">תזונה, טיפוח ובריאות הכלב</p>
+                    </div>
+                </a>
+                <a href="blog.html" class="related-card">
+                    <span class="related-icon">📝</span>
+                    <div>
+                        <h4 data-i18n="related_blog">בלוג</h4>
+                        <p data-i18n="related_blog_desc">מאמרים וטיפים מעולם הכלבים</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🐾</span>
+                    <span class="footer-logo">AllDog</span>
+                    <p data-i18n="footer_desc">המקור המהימן שלכם למידע מקצועי על כלבים - מבית AllDog Center</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_nav">ניווט מהיר</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">בית</a></li>
+                        <li><a href="training.html" data-i18n="nav_training">מדריך אילוף</a></li>
+                        <li><a href="behavior-problems.html" data-i18n="nav_behavior">בעיות התנהגות</a></li>
+                        <li><a href="breeds.html" data-i18n="nav_breeds">גזעי כלבים</a></li>
+                        <li><a href="care.html" data-i18n="nav_care">טיפול בכלבים</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_resources">משאבים</h4>
+                    <ul>
+                        <li><a href="puppy-guide.html" data-i18n="nav_puppy_guide">מדריך לגורים</a></li>
+                        <li><a href="senior-dogs.html" data-i18n="nav_senior_dogs">כלבים מבוגרים</a></li>
+                        <li><a href="faq.html" data-i18n="nav_faq">שאלות נפוצות</a></li>
+                        <li><a href="blog.html" data-i18n="nav_blog">בלוג</a></li>
+                        <li><a href="gallery.html" data-i18n="nav_gallery">גלריה</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">צור קשר</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">© 2026 AllDog Content Hub. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

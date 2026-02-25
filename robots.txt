@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.alldog.co.il/sitemap.xml
+
+# Block access to admin or private directories
+Disallow: /admin/
+Disallow: /private/

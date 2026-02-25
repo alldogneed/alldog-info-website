@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllDog - בעיות התנהגות בכלבים</title>
+    <meta name="description" content="מדריך מקיף לבעיות התנהגות בכלבים - תוקפנות, חרדה, נביחות, משיכה ברצועה ועוד. סימפטומים, גורמים וטיפים לטיפול. מבית AllDog Center.">
+    <meta name="keywords" content="בעיות התנהגות כלבים, כלב תוקפני, כלב עם חרדה, כלב נובח, משיכה ברצועה, אילוף כלבים">
+    <meta name="author" content="AllDog">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.alldog.co.il/behavior-problems.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.alldog.co.il/behavior-problems.html">
+    <meta property="og:title" content="AllDog - אנציקלופדיית בעיות התנהגות בכלבים">
+    <meta property="og:description" content="מדריך מקיף לבעיות התנהגות בכלבים - תוקפנות, חרדה, נביחות, משיכה ברצועה ועוד. סימפטומים, גורמים וטיפים לטיפול.">
+    <meta property="og:image" content="https://www.alldog.co.il/images/og-behavior.jpg">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="AllDog">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AllDog - אנציקלופדיית בעיות התנהגות בכלבים">
+    <meta name="twitter:description" content="מדריך מקיף לבעיות התנהגות בכלבים - תוקפנות, חרדה, נביחות, משיכה ברצועה ועוד.">
+    <meta name="twitter:image" content="https://www.alldog.co.il/images/og-behavior.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Poppins:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Behavior Problems Page Styles */
+        .breadcrumbs {
+            padding: 16px 0;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+        .breadcrumbs a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color var(--transition);
+        }
+        .breadcrumbs a:hover {
+            color: var(--primary-dark);
+        }
+        .breadcrumbs span {
+            margin: 0 8px;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+            margin: 40px 0 60px;
+        }
+        .problem-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px 20px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--text);
+            transition: all var(--transition);
+            box-shadow: var(--shadow);
+        }
+        .problem-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary);
+        }
+        .problem-card .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .problem-card h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+        .problem-card p {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        .problem-detail {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow);
+        }
+        .problem-detail h2 {
+            font-size: 1.6rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 3px solid var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .problem-detail h2 .detail-icon {
+            font-size: 2rem;
+        }
+        .problem-detail h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--dark-light);
+            margin: 24px 0 12px;
+        }
+        .problem-detail ul {
+            list-style: none;
+            padding: 0;
+        }
+        .problem-detail ul li {
+            position: relative;
+            padding-right: 24px;
+            margin-bottom: 8px;
+            line-height: 1.8;
+        }
+        .problem-detail ul li::before {
+            content: "●";
+            color: var(--primary);
+            position: absolute;
+            right: 0;
+            font-size: 0.7rem;
+            top: 6px;
+        }
+        .problem-detail p {
+            line-height: 1.9;
+            color: var(--text);
+        }
+
+        .problem-warning {
+            background: linear-gradient(135deg, #FEF3C7, #FDE68A);
+            border-right: 4px solid #F59E0B;
+            border-radius: var(--radius-sm);
+            padding: 20px 24px;
+            margin-top: 24px;
+        }
+        .problem-warning h4 {
+            color: #92400E;
+            font-size: 1rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .problem-warning p {
+            color: #78350F;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .cta-banner {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            border-radius: var(--radius);
+            padding: 48px 40px;
+            text-align: center;
+            margin: 60px 0;
+        }
+        .cta-banner h2 {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin-bottom: 16px;
+        }
+        .cta-banner p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            margin-bottom: 24px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .cta-banner .btn {
+            display: inline-block;
+            background: #fff;
+            color: var(--primary-dark);
+            padding: 14px 36px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all var(--transition);
+        }
+        .cta-banner .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        .related-articles {
+            margin: 60px 0;
+        }
+        .related-articles h2 {
+            font-size: 1.5rem;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 32px;
+            color: var(--dark);
+        }
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 24px;
+        }
+        .related-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px 24px;
+            text-decoration: none;
+            color: var(--text);
+            transition: all var(--transition);
+            box-shadow: var(--shadow);
+        }
+        .related-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary);
+        }
+        .related-card .related-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .related-card h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+        .related-card p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .section-intro {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            text-align: center;
+            line-height: 1.9;
+            color: var(--text);
+            font-size: 1.05rem;
+        }
+
+        .internal-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dashed var(--primary);
+            transition: all var(--transition);
+        }
+        .internal-link:hover {
+            color: var(--primary-dark);
+            border-bottom-style: solid;
+        }
+
+        @media (max-width: 768px) {
+            .problems-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+            .problem-detail {
+                padding: 24px 20px;
+            }
+            .problem-detail h2 {
+                font-size: 1.3rem;
+            }
+            .cta-banner {
+                padding: 32px 20px;
+            }
+            .cta-banner h2 {
+                font-size: 1.4rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .problems-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Schema.org Article + FAQPage + BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Article",
+                "headline": "אנציקלופדיית בעיות התנהגות בכלבים - מדריך מקיף",
+                "description": "מדריך מקיף לבעיות התנהגות בכלבים - תוקפנות, חרדה, נביחות, משיכה ברצועה ועוד. סימפטומים, גורמים וטיפים לטיפול.",
+                "image": "https://www.alldog.co.il/images/og-behavior.jpg",
+                "author": {
+                    "@type": "Organization",
+                    "name": "AllDog Center",
+                    "url": "https://www.alldog.co.il"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "AllDog",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://www.alldog.co.il/images/favicon.svg"
+                    }
+                },
+                "datePublished": "2026-02-24",
+                "dateModified": "2026-02-24",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://www.alldog.co.il/behavior-problems.html"
+                },
+                "inLanguage": "he",
+                "keywords": "בעיות התנהגות כלבים, תוקפנות, חרדת נטישה, נביחות יתר, משיכה ברצועה, אילוף כלבים"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "בית",
+                        "item": "https://www.alldog.co.il/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "בעיות התנהגות",
+                        "item": "https://www.alldog.co.il/behavior-problems.html"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "מדוע הכלב שלי מגלה תוקפנות כלפי כלבים אחרים?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "תוקפנות כלפי כלבים אחרים יכולה לנבוע מחוסר סוציאליזציה בגיל צעיר, חוויות שליליות בעבר, פחד או חוסר ביטחון, שמירה על טריטוריה, או תחרות על משאבים. חשוב לזהות את הגורם הספציפי ולפנות למאלף מוסמך לעזרה מקצועית."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "איך אני יכול לעזור לכלב שלי להתמודד עם חרדת נטישה?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "התחילו באימון הדרגתי של העזרת הכלב לבד לפרקי זמן קצרים שהולכים וגדלים. צרו שגרה רגועה לפני היציאה מהבית, השאירו צעצועי העשרה ולעיסה, והימנעו מפרידות ושובים דרמטיים. במקרים קשים, פנו להתנהגותן וטרינרי שעשוי להמליץ על טיפול תרופתי בשילוב עם אימון."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "הכלב שלי מושך חזק ברצועה - מה עושים?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "משיכה ברצועה היא בעיה נפוצה מאוד. הפתרון מתחיל בבחירת ציוד מתאים כמו רתמה מסוג anti-pull, אימון עצירה כל פעם שהכלב מותח את הרצועה, חיזוק חיובי כאשר הכלב הולך ליד הרגל, והרבה סבלנות. תרגלו תחילה בסביבה שקטה ורק אחר כך עברו לסביבות עם יותר גירויים."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "למה הכלב שלי לא מפסיק לנבוח ואיך להפסיק את זה?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "נביחות יתר יכולות לנבוע משעמום, חרדה, תגובה טריטוריאלית, צורך בתשומת לב, או גירויים סביבתיים. הפתרון תלוי בגורם: הגבירו פעילות גופנית ומנטלית, אימנו פקודת 'שקט' עם חיזוק חיובי, צמצמו גירויים לא רצויים, ואל תענישו את הכלב על נביחות כי זה עלול להחמיר את המצב."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "הכלב שלי עושה צרכים בבית למרות שהוא בוגר - מה הסיבה?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "צרכים בבית בכלב בוגר יכולים להעיד על בעיה רפואית (זיהום בדרכי השתן, בעיות עיכול), לחץ או חרדה, שינוי בשגרה, סימון טריטוריאלי, או אילוף חלקי. הצעד הראשון הוא לפנות לוטרינר לשלילת בעיה רפואית. אם מדובר בבעיה התנהגותית, יש לחזור ליסודות אילוף הניקיון עם חיזוק חיובי עקבי."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🐾</span>
+                <span>AllDog</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">דף הבית</a></li>
+                <li class="has-dropdown">
+                    <a href="breeds.html" data-i18n="nav_breeds">גזעי כלבים</a>
+                    <ul class="dropdown">
+                        <li><a href="breeds.html#popular">גזעים פופולריים</a></li>
+                        <li><a href="breeds.html#small">גזעים קטנים</a></li>
+                        <li><a href="breeds.html#large">גזעים גדולים</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="care.html" data-i18n="nav_care">טיפול בכלבים</a>
+                    <ul class="dropdown">
+                        <li><a href="care.html">תזונה ובריאות</a></li>
+                        <li><a href="training.html">אילוף כלבים</a></li>
+                        <li><a href="behavior-problems.html" class="active">בעיות התנהגות</a></li>
+                    </ul>
+                </li>
+                <li><a href="faq.html" data-i18n="nav_faq">שאלות נפוצות</a></li>
+                <li><a href="blog.html" data-i18n="nav_blog">בלוג</a></li>
+                <li><a href="gallery.html" data-i18n="nav_gallery">גלריה</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">צור קשר</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                    <span>EN</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>בעיות התנהגות בכלבים - אנציקלופדיה מקיפה</h1>
+            <p>מדריך מקצועי ומפורט להבנת בעיות התנהגות נפוצות בכלבים, סימפטומים, גורמים וטיפים ראשוניים לטיפול</p>
+        </div>
+    </section>
+
+    <!-- Breadcrumbs -->
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html">בית</a>
+            <span>&#8250;</span>
+            <strong>בעיות התנהגות</strong>
+        </nav>
+    </div>
+
+    <!-- Section Intro -->
+    <section class="section">
+        <div class="container">
+            <p class="section-intro">
+                בעיות התנהגות הן הסיבה המרכזית לנטישת כלבים בישראל ובעולם. ההבנה שמאחורי כל התנהגות לא רצויה עומד צורך שלא קיבל מענה, או למידה שגויה, היא הצעד הראשון לפתרון.
+                במדריך הזה ריכזנו 11 בעיות התנהגות נפוצות, עם סקירה מעמיקה של הסימפטומים, הגורמים האפשריים, טיפים ראשוניים ליישום עצמי, וסימנים שמעידים שהגיע הזמן לפנות לעזרה מקצועית.
+                מידע נוסף על שיטות <a href="training.html" class="internal-link">אילוף מבוסס חיזוק חיובי</a> תמצאו בעמוד האילוף שלנו,
+                ומידע על <a href="breeds.html" class="internal-link">מאפייני גזעים שונים</a> שעשוי להסביר נטיות התנהגותיות מסוימות.
+            </p>
+        </div>
+    </section>
+
+    <!-- Quick Navigation Grid -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center; margin-bottom: 8px;">ניווט מהיר - בחרו בעיה</h2>
+            <p style="text-align:center; color: var(--text-light); margin-bottom: 24px;">לחצו על כרטיס לקריאה מפורטת</p>
+            <div class="problems-grid">
+
+                <a href="#aggression" class="problem-card">
+                    <span class="card-icon">😠</span>
+                    <h3>תוקפנות</h3>
+                    <p>נהימות, חשיפת שיניים והתקפות כלפי אנשים או כלבים</p>
+                </a>
+
+                <a href="#anxiety" class="problem-card">
+                    <span class="card-icon">😰</span>
+                    <h3>חרדת נטישה</h3>
+                    <p>יללות, הרס וחרדה כשהכלב נשאר לבד בבית</p>
+                </a>
+
+                <a href="#pulling" class="problem-card">
+                    <span class="card-icon">🏃</span>
+                    <h3>משיכה ברצועה</h3>
+                    <p>גרירת הבעלים בטיולים והפיכת ההליכה למאבק</p>
+                </a>
+
+                <a href="#barking" class="problem-card">
+                    <span class="card-icon">🗣️</span>
+                    <h3>נביחות יתר</h3>
+                    <p>נביחות בלתי פוסקות על כל גירוי בסביבה</p>
+                </a>
+
+                <a href="#biting" class="problem-card">
+                    <span class="card-icon">😬</span>
+                    <h3>נשיכות</h3>
+                    <p>נשיכות משחק, פחד או שליטה שדורשות טיפול מיידי</p>
+                </a>
+
+                <a href="#housetraining" class="problem-card">
+                    <span class="card-icon">🏠</span>
+                    <h3>צרכים בבית</h3>
+                    <p>כלב שעושה צרכים בבית למרות אילוף ניקיון</p>
+                </a>
+
+                <a href="#chewing" class="problem-card">
+                    <span class="card-icon">🦷</span>
+                    <h3>לעיסה הרסנית</h3>
+                    <p>השמדת רהיטים, נעליים וחפצים אישיים</p>
+                </a>
+
+                <a href="#scavenging" class="problem-card">
+                    <span class="card-icon">🍽️</span>
+                    <h3>אכילה מהרצפה</h3>
+                    <p>הרמת מזון וחפצים מסוכנים מהקרקע בטיולים</p>
+                </a>
+
+                <a href="#jumping" class="problem-card">
+                    <span class="card-icon">⬆️</span>
+                    <h3>קפיצה על אנשים</h3>
+                    <p>קפיצה על אורחים ועוברי אורח בהתלהבות</p>
+                </a>
+
+                <a href="#territorial" class="problem-card">
+                    <span class="card-icon">🏰</span>
+                    <h3>טריטוריאליות</h3>
+                    <p>שמירת יתר על הבית, החצר או הבעלים</p>
+                </a>
+
+                <a href="#impulse" class="problem-card">
+                    <span class="card-icon">⚡</span>
+                    <h3>ניהול דחפים</h3>
+                    <p>חוסר שליטה עצמית, היפראקטיביות וקושי להירגע</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 11 Behavior Problems ========== -->
+    <section class="section">
+        <div class="container">
+
+            <!-- 1. Aggression -->
+            <div class="problem-detail" id="aggression">
+                <h2><span class="detail-icon">😠</span> תוקפנות בכלבים</h2>
+                <p>
+                    תוקפנות היא אחת מבעיות ההתנהגות המורכבות והמסוכנות ביותר בכלבים. היא יכולה להתבטא בדרגות שונות, מנהימה שקטה ועד תקיפה פיזית ממשית.
+                    חשוב להבין שתוקפנות היא לעולם לא "רוע" אלא תגובה לרגש שלילי כמו פחד, כאב, תסכול או הגנה על משאב.
+                    הבנת סוג התוקפנות היא המפתח לטיפול נכון. למידע על <a href="breeds.html" class="internal-link">גזעים בעלי נטייה לשמירה</a>, עיינו באנציקלופדיית הגזעים שלנו.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>נהימה, שפה מקופלת וחשיפת שיניים כלפי אנשים, כלבים או חיות אחרות</li>
+                    <li>גוף נוקשה, זנב זקוף ומתוח, ומבט ישיר וקבוע (staring) כלפי היעד</li>
+                    <li>ניסיונות נשיכה - snap באוויר או נשיכה בעוצמה משתנה</li>
+                    <li>התנפלות לעבר אנשים או כלבים ברצועה (reactivity) עם נביחות אינטנסיביות</li>
+                    <li>שמירה אגרסיבית על מזון, צעצועים או מקום השינה (resource guarding)</li>
+                    <li>תוקפנות פתאומית ללא טריגר ברור (דגל אדום שמחייב בדיקה וטרינרית)</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    הגורמים לתוקפנות מגוונים ולעיתים משלימים זה את זה. חוסר סוציאליזציה מספקת בגיל הקריטי (3-14 שבועות) עלול להוביל לפחד מגירויים חדשים, שמתבטא בתוקפנות הגנתית. חוויות טראומטיות כמו התעללות, כלביית לחימה או תקיפה על ידי כלב אחר, יוצרות תגובות מותנות של פחד. כאב כרוני או מחלה עלולים להפוך כלב שקט לתוקפן. גנטיקה משחקת תפקיד, אך סביבה ולמידה מכריעות יותר. שימוש בענישה פיזית באילוף עלול להסלים תוקפנות באופן משמעותי.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>זהו את הטריגרים המדויקים - מה, מי ובאילו נסיבות הכלב מגיב תוקפנית</li>
+                    <li>הימנעו לגמרי ממצבים שמעוררים את התוקפנות עד לקבלת הדרכה מקצועית</li>
+                    <li>אל תענישו תוקפנות - ענישה מגבירה את הלחץ ומחמירה את הבעיה</li>
+                    <li>החלו בעבודה על "Look at That" - לימדו את הכלב להסתכל על הטריגר ולחזור אליכם תמורת פרס</li>
+                    <li>השתמשו בזמם מתאים בטיולים כשכבת הגנה, ואל תתביישו בכך</li>
+                    <li>שמרו על מרחק בטוח מטריגרים - עבדו מתחת לסף התגובה של הכלב</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        כל מקרה של תוקפנות מחייב הערכה מקצועית. פנו מיד להתנהגותן כלבים מוסמך אם הכלב נשך (גם אם ללא חבלה), אם התוקפנות מכוונת לילדים או אנשים פגיעים, אם התוקפנות הולכת ומחמירה, או אם אתם חשים חוסר ביטחון בניהול המצב.
+                        בדיקת וטרינר היא שלב ראשון חובה כדי לשלול גורם כאב או מחלה.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2. Separation Anxiety -->
+            <div class="problem-detail" id="anxiety">
+                <h2><span class="detail-icon">😰</span> חרדת נטישה</h2>
+                <p>
+                    חרדת נטישה (Separation Anxiety) היא מצוקה רגשית אמיתית שהכלב חווה כשהוא נפרד מבעליו.
+                    זו אינה "נקמה" או "קנאה" אלא תגובת לחץ עזה שגורמת לסבל ממשי.
+                    הבעיה נפוצה במיוחד בכלבים שאומצו ממקלטים, בגורים שנלקחו מוקדם מדי מהאם, ובכלבים שעברו שינויים משמעותיים בשגרה.
+                    למידע על <a href="care.html" class="internal-link">טיפול נכון ושגרה בריאה לכלב</a>, עיינו בעמוד הטיפול.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>יללות, נביחות ובכי מתמשכים כשהכלב נשאר לבד - לעיתים דקות ספורות אחרי היציאה</li>
+                    <li>הרס ממוקד סביב דלתות, חלונות ויציאות - ניסיון "בריחה" אחרי הבעלים</li>
+                    <li>צרכים בבית למרות אילוף ניקיון תקין בנוכחות הבעלים</li>
+                    <li>ריור מוגבר, רעד, הליכה חוזרת ונשנית (pacing) ואנחות</li>
+                    <li>סירוב לאכול או לשתות כשהכלב לבד</li>
+                    <li>תסמיני חרדה כבר בשלב ההכנה ליציאה - לקיחת מפתחות, נעילת נעליים</li>
+                    <li>דביקות יתר בבעלים גם כשהם בבית - עקיבה מחדר לחדר</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    חרדת נטישה נובעת לרוב משילוב של גורמים. התקשרות לא בטוחה (insecure attachment) לבעלים, חוסר עצמאות שנלמד בגיל צעיר, שינוי פתאומי בשגרה (כמו חזרה לעבודה אחרי חופשה ארוכה), מעבר דירה, אובדן של בן משפחה או חיית מחמד נוספת, או חוויות נטישה קודמות (כלבי מקלט). בחלק מהמקרים יש רכיב גנטי שמשפיע על רגישות הכלב לפרידה. גורים שלא למדו להישאר לבד בהדרגתיות עלולים לפתח חרדה.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>בנו עצמאות בהדרגה - התחילו מפרידות של שניות בודדות בתוך הבית (מאחורי דלת סגורה)</li>
+                    <li>צרו שגרה שקטה לפני יציאה - הימנעו מפרידות דרמטיות ומ"יאללה ביי" רגשי</li>
+                    <li>השאירו צעצועי העשרה כמו קונג ממולא או פאזלים של מזון</li>
+                    <li>אימנו את הכלב לשכב על מקומו ולהירגע בנפרד מכם גם כשאתם בבית</li>
+                    <li>שקלו שימוש במוזיקה רגועה או רעש לבן ברקע</li>
+                    <li>אל תעמידו פנים שלא קרה כלום כשאתם חוזרים - חיזקו רוגע, לא התרגשות</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו למומחה אם הכלב פוצע את עצמו בניסיונות בריחה, אם הבעיה לא משתפרת לאחר שבועיים של עבודה עקבית, אם הכלב מפסיק לאכול לגמרי כשהוא לבד, או אם יש תלונות משכנים. התנהגותן וטרינרי יכול לשקול טיפול תרופתי תומך בשילוב עם תוכנית אימון.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. Leash Pulling -->
+            <div class="problem-detail" id="pulling">
+                <h2><span class="detail-icon">🏃</span> משיכה ברצועה</h2>
+                <p>
+                    משיכה ברצועה היא אולי הבעיה הנפוצה ביותר שבעלי כלבים מדווחים עליה. טיול שאמור להיות חוויה מהנה הופך למאבק כוחות מתסכל. כלב שמושך ברצועה לא רק גורם לאי-נוחות פיזית לבעליו, אלא גם עלול לפגוע בצווארו, בקנה הנשימה שלו ובגבו. הבשורה הטובה היא שזו בעיה שניתן לפתור עם עקביות, סבלנות והציוד הנכון.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>הכלב הולך כל הזמן בקצה הרצועה כשהיא מתוחה לחלוטין</li>
+                    <li>גרירת הבעלים לכיוון גירויים - כלבים אחרים, ריחות, אנשים</li>
+                    <li>שיעול או חניקה עקב לחץ על הצוואר (בשימוש בקולר)</li>
+                    <li>זיגזוג מצד לצד ברחוב, חוסר תשומת לב לבעלים</li>
+                    <li>התנפלות לריצה כשנפתחת הדלת או כשרואים כלב אחר</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    הסיבה העיקרית למשיכה ברצועה היא פשוטה: זה עובד. הכלב מושך, הבעלים הולך אחריו, והכלב מגיע לאן שרצה. כך הוא לומד שמשיכה = התקדמות. בנוסף, הקצב הטבעי של כלבים מהיר בהרבה מקצב ההליכה האנושי. חוסר אימון בסיסי, עודף אנרגיה שלא שוחרר, וגירויים סביבתיים חזקים (ריחות, כלבים, חתולים) מחמירים את הבעיה. לעיתים חוסר סוציאליזציה גורם להתרגשות יתר מכל גירוי חדש. מידע על רמות אנרגיה לפי גזע תמצאו ב<a href="breeds.html" class="internal-link">עמוד הגזעים</a> שלנו.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>עברו מקולר לרתמה מסוג anti-pull עם חיבור קדמי - זה מפחית את כוח המשיכה</li>
+                    <li>יישמו את שיטת "העץ" - ברגע שהרצועה נמתחת, עמדו כמו עץ. המשיכו רק כשהרצועה רפויה</li>
+                    <li>תגמלו את הכלב בחטיפים כשהוא הולך לידכם ברצועה רפויה</li>
+                    <li>התחילו אימונים בסביבה שקטה (חצר, רחוב שקט) ובנו הדרגתיות</li>
+                    <li>שחררו אנרגיה לפני הטיול - משחק קצר בבית או בחצר</li>
+                    <li>שנו כיוון באופן אקראי - לימדו את הכלב לעקוב אחריכם ולא להוביל</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו למאלף כלבים אם המשיכה מלווה בריאקטיביות (נביחות, התנפלות) כלפי כלבים או אנשים, אם הכלב גדול וחזק ויש סכנה פיזית לבעלים, או אם ניסיתם להתמודד לבד במשך חודש ללא שיפור. מאלף מקצועי יכול להתאים תוכנית אישית ולהדגים טכניקות נכונות.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 4. Excessive Barking -->
+            <div class="problem-detail" id="barking">
+                <h2><span class="detail-icon">🗣️</span> נביחות יתר</h2>
+                <p>
+                    נביחה היא אמצעי תקשורת טבעי ולגיטימי של כלבים. הבעיה מתחילה כשהנביחות הופכות לבלתי נשלטות, מתמשכות ומפריעות לחיי היום-יום של המשפחה והשכנים. חשוב להבין שנביחה היא תמיד סימפטום - כדי לפתור אותה, צריך להבין מה מניע אותה. כל סוג נביחה דורש גישה שונה, ומה שעובד לנביחת שעמום לא יעבוד לנביחת חרדה.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>נביחות ממושכות על כל רעש - דלת, מעלית, עוברי אורח, ציפורים</li>
+                    <li>נביחות דרישה - נביחה לקבלת מזון, תשומת לב או יציאה לטיול</li>
+                    <li>נביחות חרדה - צליל גבוה ומונוטוני, לעיתים מלווה ביללות</li>
+                    <li>נביחות אזעקה - סדרות קצרות ועוצמתיות כתגובה לגירוי ספציפי</li>
+                    <li>נביחות משחק - התלהבות יתר בזמן משחק או כשמגיעים אורחים</li>
+                    <li>נביחות בטיולים - כלפי כלבים, רוכבי אופניים או רצים</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    שעמום וחוסר גירוי מנטלי הם הגורם השכיח ביותר - כלב שאין לו מה לעשות ימצא לעצמו עיסוק, ונביחה היא הפעילות הנגישה ביותר. חרדה ולחץ (כולל חרדת נטישה) גורמים לנביחות כמנגנון הרגעה עצמית. תגובה טריטוריאלית על הבית ולמידה מחוזקת (הכלב נובח, הגירוי מסתלק, הכלב לומד שנביחה "עובדת") מנציחות את הבעיה. בנוסף, לחלק מהגזעים יש נטייה גנטית לנביחות - למשל ביגלים, שלטיז וגזעי רועים. מידע נוסף על <a href="care.html" class="internal-link">העשרה מנטלית וגירוי יומי</a> בעמוד הטיפול בכלבים.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>זהו את סוג הנביחה ואת הטריגר - הפתרון תלוי בגורם</li>
+                    <li>הגבירו פעילות גופנית ומנטלית - צעצועי העשרה, חיפוש אוכל, אימוני ציות</li>
+                    <li>אימנו פקודת "שקט" - חכו לרגע שקט, תגמלו מיד, ובנו משך</li>
+                    <li>אל תצעקו על הכלב שנובח - מבחינתו אתם מצטרפים לנביחה</li>
+                    <li>צמצמו גירויים לא רצויים - סגרו תריסים, הרחיקו את הכלב מהחלון</li>
+                    <li>התעלמו מנביחות דרישה לחלוטין - כל תגובה (גם שלילית) מחזקת את ההתנהגות</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו לעזרה אם הנביחות מלוות בתוקפנות או חרדה חמורה, אם קיבלתם תלונות משכנים או התראה מהוועד, אם הכלב נובח שעות ברציפות כשאתם לא בבית, או אם הנביחות התחילו בפתאומיות ללא סיבה ברורה (ייתכן גורם רפואי כמו כאב, ירידה בשמיעה או קוגניציה).
+                    </p>
+                </div>
+            </div>
+
+            <!-- 5. Biting -->
+            <div class="problem-detail" id="biting">
+                <h2><span class="detail-icon">😬</span> נשיכות</h2>
+                <p>
+                    נשיכות בכלבים הן נושא שיש לקחת ברצינות רבה. יש להבדיל בין "נשיכות גור" (mouthing) שהן חלק טבעי מההתפתחות, לבין נשיכות בכלב בוגר שמעידות על בעיה התנהגותית או רגשית שדורשת התערבות. גם נשיכה "קלה" שלא גורמת לפציעה היא סימן אזהרה שלא כדאי להתעלם ממנו. ההבנה של סולם התוקפנות (Ladder of Aggression) חיונית לכל בעל כלב.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>נשיכות משחק חזקות שלא פוחתות עם הגיל (מעל 5 חודשים)</li>
+                    <li>צביטות או לקיחת ידיים לפה כשהכלב מתרגש או רוצה משהו</li>
+                    <li>snap באוויר - נשיכת אזהרה שמטרתה להרחיק את הגורם המאיים</li>
+                    <li>נשיכה בזמן טיפול - סירוק, רחצה, גזירת ציפורניים או בדיקת וטרינר</li>
+                    <li>נשיכה בזמן אכילה או כשמנסים לקחת חפץ מהפה</li>
+                    <li>נשיכה כלפי ילדים שמתקרבים או נוגעים בכלב</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    בגורים, נשיכות הן חלק טבעי מלמידת עכיבת נשיכה (bite inhibition) - תהליך שבדרך כלל נלמד מהאם ומהאחים. גורים שנלקחו מוקדם מדי מהשגר (לפני גיל 8 שבועות) עלולים לא לרכוש מיומנות זו. בכלבים בוגרים, נשיכות נובעות לרוב מפחד, כאב, הגנה על משאבים, או חוסר סוציאליזציה. חוויות שליליות חוזרות (למשל ילדים שמפריעים לכלב בזמן מנוחה) מובילות ללמידה שנשיכה היא הדרך היחידה להגן על עצמו. אילוף מבוסס ענישה עלול ליצור כלב שנושך ללא אזהרה.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>בגורים - הפסיקו משחק מיד כשהשיניים נוגעות בעור, והפנו ללעיסת צעצוע מותר</li>
+                    <li>לעולם אל תענישו כלב על נשיכה - זה מלמד אותו להפסיק להזהיר לפני שהוא נושך</li>
+                    <li>לימדו ילדים כיצד להתנהג נכון סביב כלבים - לכבד מרחב, לא להפריע בזמן אכילה או שינה</li>
+                    <li>בנו אסוציאציות חיוביות עם טיפולים - גזירת ציפורניים = חטיף משובח</li>
+                    <li>תרגלו "מסחר" - לקיחת חפצים מהכלב תמורת פרס שווה ערך</li>
+                    <li>תנו לכלב מרחב בטוח (מיטה, כלוב פתוח) שממנו אף אחד לא מפריע לו</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו באופן מיידי לבעל מקצוע אם הכלב נשך וגרם לפציעה, אם הנשיכות מכוונות לילדים, אם הכלב נושך ללא אזהרה מוקדמת (ללא נהימה או אזהרות גוף), או אם הנשיכות הולכות ומתגברות בתדירות ובעוצמה. אל תחכו שהמצב "יעבור מעצמו".
+                    </p>
+                </div>
+            </div>
+
+            <!-- 6. Housetraining -->
+            <div class="problem-detail" id="housetraining">
+                <h2><span class="detail-icon">🏠</span> צרכים בבית</h2>
+                <p>
+                    בעיות ניקיון בכלב בוגר הן מצב מתסכל ומביך עבור בעלי הכלב, ומלחיץ עבור הכלב עצמו.
+                    חשוב להבין שכלב לא עושה צרכים בבית "מתוך רוע" או "בכוונה" - יש תמיד סיבה, בין אם רפואית, רגשית או הקשורה לאילוף חסר.
+                    הצעד הראשון הוא תמיד לשלול בעיה רפואית באמצעות בדיקת וטרינר. מידע נוסף על <a href="care.html" class="internal-link">בריאות הכלב ובדיקות שגרתיות</a> בעמוד הטיפול.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>השתנה בבית למרות יציאות סדירות - לעיתים במקומות קבועים</li>
+                    <li>עשיית צרכים בבית רק כשהבעלים לא נוכח (סימן אפשרי לחרדת נטישה)</li>
+                    <li>סימון טריטוריאלי - כמויות קטנות על רהיטים, קירות ומשקופים</li>
+                    <li>חזרה לצרכים בבית אחרי תקופה של ניקיון תקין (רגרסיה)</li>
+                    <li>השתנה מהתרגשות (excitement urination) בעיקר בכלבים צעירים</li>
+                    <li>השתנה מכניעות (submissive urination) - כשמוכיחים, נוגעים או מתכופפים מעל הכלב</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    גורמים רפואיים הם הסיבה השכיחה ביותר לאובדן ניקיון פתאומי: זיהום בדרכי השתן, סוכרת, בעיות כליות, מחלות מעיים, או תופעת לוואי של תרופה. בכלבים מבוגרים, תסמונת קוגניטיבית (דמנציה כלבית) יכולה לגרום לאובדן הרגלי ניקיון. גורמים התנהגותיים כוללים: אילוף ניקיון חלקי או שגוי (ענישה על צרכים בבית גורמת לכלב להסתתר ולא להפסיק), חרדת נטישה, לחץ סביבתי (מעבר דירה, חיית מחמד חדשה, תינוק חדש), ושינוי בשגרת היציאות.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>פנו לוטרינר לבדיקת שתן וצואה לשלילת בעיה רפואית</li>
+                    <li>חזרו ליסודות אילוף הניקיון - יציאות תכופות, חיזוק נדיב בחוץ</li>
+                    <li>נקו אזורים מזוהמים עם ניקוי אנזימטי (לא אקונומיקה) שמפרק ריח שתן</li>
+                    <li>אל תענישו לעולם על צרכים בבית - זה רק מלמד את הכלב להסתתר</li>
+                    <li>צרו שגרת יציאות קבועה - אחרי ארוחות, שינה ומשחק</li>
+                    <li>שקלו שימוש בכלוב (crate) כאשר אינכם יכולים לפקח על הכלב</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו לוטרינר מיד אם יש דם בשתן או בצואה, אם הכלב שותה כמויות חריגות של מים, אם אובדן הניקיון התחיל בפתאומיות, או אם הכלב מבוגר ומאבד שליטה. אם הבעיה התנהגותית ולא רפואית, מאלף מקצועי יכול לבנות תוכנית אילוף ניקיון מותאמת.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 7. Destructive Chewing -->
+            <div class="problem-detail" id="chewing">
+                <h2><span class="detail-icon">🦷</span> לעיסה הרסנית</h2>
+                <p>
+                    לעיסה היא התנהגות טבעית וחיונית לכלבים - היא מסייעת בניקוי שיניים, מפחיתה לחץ ומספקת גירוי מנטלי. הבעיה מתחילה כשהכלב בוחר לכרסם רהיטים, נעליים, כבלי חשמל או חפצים אישיים, במקום צעצועים ומוצרי לעיסה מותרים. לעיסה הרסנית היא לרוב סימפטום לצורך שלא קיבל מענה ולא בעיה בפני עצמה.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>כרסום וניסור של רהיטים - רגלי שולחנות, ספות, מסגרות דלתות</li>
+                    <li>השמדת נעליים, בגדים, שלטים וחפצים אישיים של בני המשפחה</li>
+                    <li>כרסום קירות, רצפות ומשקופים (בעיקר בחרדת נטישה)</li>
+                    <li>קריעת כריות, מזרנים ומצעים</li>
+                    <li>כרסום כבלי חשמל ומטענים - סכנת חיים ממשית</li>
+                    <li>לעיסת עצמו - כפות רגליים, זנב (סימן אפשרי לבעיה רפואית או לחץ)</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    בגורים, לעיסה מוגברת היא חלק טבעי מתהליך החלפת שיניים (3-7 חודשים) ומטרתה להקל על הכאב. בכלבים בוגרים, הגורם המרכזי הוא שעמום וחוסר גירוי מנטלי - כלב שאין לו עיסוק ימצא דרכים יצירתיות לבדר את עצמו. חרדת נטישה גורמת ללעיסה ממוקדת סביב יציאות. לחץ כללי, חוסר פעילות גופנית מספקת, ואף בעיות תזונתיות (פיקה - אכילת חומרים לא מתאימים) יכולים להוביל ללעיסה הרסנית. מידע על <a href="training.html" class="internal-link">אימוני העשרה מנטלית</a> יכול לסייע בפתרון.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>ספקו מגוון צעצועי לעיסה מאושרים - קונגים, עצמות ניילון, חבלים, לעיסות טבעיות</li>
+                    <li>החליפו צעצועים בתדירות גבוהה כדי לשמור על עניין</li>
+                    <li>הגבילו גישה לחפצים אסורים - ניהול סביבה (management) הוא חצי מהפתרון</li>
+                    <li>הגבירו פעילות גופנית ומנטלית - כלב עייף הוא כלב מרוצה</li>
+                    <li>תפסו את הכלב בזמן - הפנו ללעיסה מותרת וחזקו בחטיף</li>
+                    <li>השתמשו בספריי מר (bitter apple) על חפצים שלא ניתן להסתיר</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו לעזרה אם הכלב בולע חלקים מחפצים (סכנה לחסימת מעיים), אם הלעיסה ממוקדת סביב יציאות (חשד לחרדת נטישה), אם הכלב לועס את גופו באובססיביות (OCD כלבי), או אם הלעיסה גורמת לנזק כספי משמעותי למרות ניהול סביבה.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 8. Scavenging -->
+            <div class="problem-detail" id="scavenging">
+                <h2><span class="detail-icon">🍽️</span> אכילה מהרצפה</h2>
+                <p>
+                    אכילה מהרצפה ומהקרקע (scavenging) היא אינסטינקט טבעי חזק מאוד שנשמר מתקופת הכלבים הפראיים. הכלב רואה משהו שנראה או מריח מעניין, ובלעדי כל שיקול - מיד מכניס לפה.
+                    מעבר לגועל ולסרבול, זו בעיה שיכולה לסכן את חיי הכלב: הרעלות מפיתיונות, חסימות מעיים מעצמות או פלסטיק, וזיהומים מבקטריות הם סכנות ממשיות.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>הרמה מהירה ובליעה של כל מזון מהקרקע בטיולים</li>
+                    <li>חיטוט בפחי אשפה, שקיות זבל וערימות עלים</li>
+                    <li>אכילת צואה (coprophagia) - שלו או של כלבים אחרים</li>
+                    <li>הכנסת אבנים, מקלות, פלסטיק וחומרים לא אכילים לפה</li>
+                    <li>סירוב לשחרר חפצים מהפה, בריחה עם ה"מציאה"</li>
+                    <li>בדיקת כל פינה ומשטח בחיפוש אובססיבי אחרי שאריות</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    האינסטינקט האופורטוניסטי של הכלב הוא הבסיס - בטבע, כלבים שמצאו ואכלו מזון שרד. חוסר תזונתי או ספיגה לקויה של מזון יכולים להגביר את הדחף. שעמום וחוסר גירוי מנטלי גורמים לכלב לחפש הרפתקאות בטיול. חיזוק לא מכוון מצד הבעלים - רדיפה אחרי הכלב שתפס משהו, שנתפסת כמשחק מרדף מהנה. בכלבים מסוימים, תחרות על מזון בכלביות או בבתים מרובי כלבים יוצרת הרגל של "לתפוס הכל מהר". אכילת צואה עשויה להיות קשורה לחוסר תזונתי, אנזימי עיכול, לחץ, או פשוט הרגל.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>אימנו פקודת "עזוב" (leave it) חזקה ואמינה - התחילו בבית עם חטיפים ובנו מורכבות</li>
+                    <li>תרגלו "מסחר" - הכלב מוותר על מה שבפיו תמורת חטיף שווה ערך או טוב יותר</li>
+                    <li>הקפידו שהכלב ייצא לטיול שבע - כלב רעב ייאסף הכל</li>
+                    <li>שקלו שימוש בזמם סל (basket muzzle) בטיולים באזורים בעייתיים</li>
+                    <li>שימרו על רצועה קצרה באזורים עם פיתיונות ידועים</li>
+                    <li>ספקו העשרה ומשחקי חיפוש מזון מבוקרים שמספקים את הצורך בחיטוט</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו מיד לוטרינר אם הכלב בלע חומר חשוד שעלול להיות רעיל, עצם חד, או חפץ שעלול לגרום לחסימה. פנו להתנהגותן אם ההתנהגות אובססיבית ולא נענית לאימון בסיסי, או אם הכלב אוכל צואה באופן כפייתי (לשלילת בעיה רפואית).
+                    </p>
+                </div>
+            </div>
+
+            <!-- 9. Jumping -->
+            <div class="problem-detail" id="jumping">
+                <h2><span class="detail-icon">⬆️</span> קפיצה על אנשים</h2>
+                <p>
+                    קפיצה על אנשים היא אחת מבעיות ההתנהגות הנפוצות ביותר, ולמעשה היא התנהגות שבני אדם יוצרים ומחזקים ללא כוונה.
+                    כשגור קטן וחמוד קופץ עלינו - אנחנו מלטפים, מחייכים ונותנים תשומת לב. כשאותו כלב גדל ושוקל 30 ק"ג, פתאום ההתנהגות הופכת לבעייתית ואף מסוכנת, במיוחד כלפי ילדים קטנים ומבוגרים.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>קפיצה על הבעלים כשחוזרים הביתה - מלווה בהתרגשות קיצונית</li>
+                    <li>קפיצה על אורחים שמגיעים לבית</li>
+                    <li>קפיצה על עוברי אורח בטיולים, במיוחד ילדים</li>
+                    <li>הנחת כפות קדמיות על גוף האדם, דחיפה, ולעיתים שריטות</li>
+                    <li>קפיצה בזמן הכנת אוכל, לקיחת הרצועה, או כל פעילות מרגשת</li>
+                    <li>חוסר שליטה מוחלט ברגעי התרגשות - לא מגיב לפקודות</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    הגורם המרכזי הוא חיזוק בלתי מכוון: כל פעם שהכלב קפץ וקיבל תשומת לב (גם שלילית - "לא!", דחיפה, מבט), הוא למד שקפיצה = תשומת לב. כלבים מחפשים מגע עיניים ואינטראקציה עם הפנים, ומכיוון שהפנים שלנו גבוהות, הם קופצים כדי להגיע אליהן. זוהי גם התנהגות ברכה טבעית בכלבים - גורים מלקקים את שפתי הכלבה כשהיא חוזרת. התרגשות יתר, חוסר אימון של התנהגות חלופית, וחוסר עקביות בין בני המשפחה (חלקם מרשים וחלקם לא) מנציחים את הבעיה.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>התעלמו לחלוטין מהכלב כשהוא קופץ - הפנו גב, אל תסתכלו, אל תדברו, אל תיגעו</li>
+                    <li>תגמלו בנדיבות ברגע שארבע הכפות על הרצפה - "כן! ילד טוב!" + חטיף</li>
+                    <li>אימנו התנהגות חלופית - "שב" כתנאי לקבלת תשומת לב, מזון, רצועה</li>
+                    <li>בקשו מאורחים לשתף פעולה - להתעלם עד שהכלב רגוע, ורק אז ללטף</li>
+                    <li>היו עקביים - כל בני המשפחה חייבים לנהוג אותו דבר, תמיד</li>
+                    <li>אימנו כניסה רגועה לבית - כנסו, התעלמו מהכלב, הניחו חפצים, ורק אז קראו לו ברוגע</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו למאלף אם הקפיצה מלווה בצביטות או נשיכות, אם הכלב גדול ומהווה סכנה פיזית, אם ההתנהגות לא משתפרת למרות עקביות של מספר שבועות, או אם הקפיצה מלווה בהתרגשות בלתי נשלטת שכוללת השתנה מהתרגשות.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 10. Territorial -->
+            <div class="problem-detail" id="territorial">
+                <h2><span class="detail-icon">🏰</span> טריטוריאליות</h2>
+                <p>
+                    טריטוריאליות היא התנהגות טבעית שנובעת מהאינסטינקט של הכלב לשמור על מרחב המחיה שלו ועל משפחתו.
+                    רמה מסוימת של ערנות היא נורמלית ואפילו רצויה, אבל כשהכלב הופך לאגרסיבי כלפי כל אדם או כלב שמתקרב לבית, לחצר, לרכב או אפילו לבעלים, מדובר בבעיה שיכולה להיות מסוכנת.
+                    <a href="breeds.html" class="internal-link">גזעי שמירה כמו רוטוויילר, דוברמן וג'רמן שפרד</a> עשויים להיות בעלי נטייה מוגברת לטריטוריאליות.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>נביחות אגרסיביות ואינטנסיביות על כל מי שמתקרב לשטח הבית</li>
+                    <li>התנהגות מאיימת כלפי דוורים, שליחים, אורחים ועובדי תחזוקה</li>
+                    <li>שמירה על הרכב - תוקפנות כלפי כל מי שמתקרב לחלונות</li>
+                    <li>סימון שתן מוגבר בגבולות הטריטוריה - גדר, פינות החצר</li>
+                    <li>שמירה על הבעלים (owner guarding) - תוקפנות כלפי כל מי שמתקרב</li>
+                    <li>ריצה לאורך הגדר עם נביחות כלפי עוברי אורח או כלבים שכנים</li>
+                    <li>הסלמה מנביחה לניסיונות תקיפה כשמישהו נכנס לשטח</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    גנטיקה משחקת תפקיד משמעותי - גזעי שמירה פותחו במשך מאות שנים להגן על רכוש ובני אדם. חוסר סוציאליזציה גורם לכלב לראות כל זר כאיום. חיזוק לא מכוון קורה כשהדוור מגיע, הכלב נובח, הדוור הולך, והכלב לומד ש"הרחקתי את האיום". בידוד ממושך בחצר ללא אינטראקציה חברתית מחמיר את הנטייה. לחץ כרוני, חוסר ביטחון, ולעיתים הדרכה שגויה שמעודדת "שמירה" מגבירים את ההתנהגות.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>הגבילו גישה חזותית לגירויים - סגרו חלונות, הגביהו גדרות, השתמשו ברשתות אטומות</li>
+                    <li>בנו אסוציאציות חיוביות עם אורחים - אורח = חטיפים משובחים</li>
+                    <li>אימנו את הכלב ללכת למקומו כשמגיעים אורחים ותגמלו על רוגע</li>
+                    <li>הרבו בסוציאליזציה מבוקרת - חשיפה חיובית לאנשים מגוונים</li>
+                    <li>אל תעודדו נביחת שמירה - לא "שומר טוב!" ולא גם "שקט!" רגזני</li>
+                    <li>ספקו פעילות גופנית ומנטלית יומית שתפחית מתח כללי</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו מיד אם הכלב ניסה לתקוף אורח או עובר אורח, אם הטריטוריאליות כוללת שמירה על הבעלים (owner guarding), אם הכלב ברח מהחצר לרדוף אחרי אנשים, או אם ההתנהגות מסלימה ויש תלונות משכנים. טריטוריאליות חמורה דורשת עבודה עם מומחה להתנהגות כלבים.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 11. Impulse Control -->
+            <div class="problem-detail" id="impulse">
+                <h2><span class="detail-icon">⚡</span> ניהול דחפים</h2>
+                <p>
+                    ניהול דחפים (impulse control) הוא היכולת של הכלב לעצור, לחשוב ולבחור בהתנהגות מבוקרת במקום לפעול על פי הדחף הראשוני.
+                    כלב עם בעיית ניהול דחפים חי במצב של "עכשיו-עכשיו" מתמיד - הוא רוצה את החטיף עכשיו, רוצה לרוץ לכלב ההוא עכשיו, רוצה לקפוץ על האורח עכשיו.
+                    זו לא "חוצפה" - זה חוסר מיומנות שניתן ללמד. למעשה, ניהול דחפים הוא היסוד עליו נבנה כל <a href="training.html" class="internal-link">תהליך אילוף מוצלח</a>.
+                </p>
+
+                <h3>סימפטומים</h3>
+                <ul>
+                    <li>חוסר יכולת להתיישב ברוגע - תנועתיות מתמדת, קפיצות, סיבובים</li>
+                    <li>חטיפת מזון מהיד, מהשולחן או מהדלפק במהירות בזק</li>
+                    <li>התפרצות מהדלת ברגע שנפתחת, ללא המתנה לאישור</li>
+                    <li>קושי לשמור על פקודת "שב" או "הישאר" למשך יותר משניות ספורות</li>
+                    <li>תגובתיות קיצונית לגירויים - כל ציפור, כלב, או רעש גורם להתפרצות</li>
+                    <li>משיכת הרצועה בשילוב זיגזוג ו"שיגעון" בטיולים</li>
+                    <li>קושי להירגע אחרי התרגשות - נדרשות דקות ארוכות עד שהכלב נרגע</li>
+                </ul>
+
+                <h3>גורמים אפשריים</h3>
+                <p>
+                    גיל הוא גורם מרכזי - גורים וכלבים צעירים (עד גיל 2-3) טרם פיתחו באופן מלא את היכולת לוויסות עצמי, בדיוק כמו ילדים קטנים. חוסר אימון מובנה של סבלנות והמתנה מונע מהכלב לרכוש את המיומנות הזו. פעילות גופנית לא מספקת גורמת לאנרגיה מצטברת שמתבטאת בהיפראקטיביות. חיזוק של התנהגות אימפולסיבית (למשל, זריקת כדור כל פעם שהכלב מביא ונובח) מלמד שדחיינות משתלמת. תזונה לא מאוזנת עם עודף סוכרים ומילויים עלולה להשפיע על רמת הפעילות. בחלק מהגזעים, רמת האנרגיה הגבוהה מטבעם דורשת עבודה מוגברת על ויסות.
+                </p>
+
+                <h3>טיפים ראשוניים</h3>
+                <ul>
+                    <li>אימנו "שב" ו"חכה" לפני כל דבר מתגמל - אוכל, דלת, רצועה, צעצוע</li>
+                    <li>תרגלו "It's Your Choice" - הניחו חטיף בכף יד פתוחה, סגרו כשהכלב מנסה לקחת, פתחו כשהוא מחכה</li>
+                    <li>למדו את הכלב "Place" - ללכת למקום מוגדר ולהישאר שם ברוגע</li>
+                    <li>תגמלו רוגע באופן אקטיבי - לא רק התנהגויות אנרגטיות</li>
+                    <li>בנו משך ומרחק בהדרגתיות לכל תרגיל של שליטה עצמית</li>
+                    <li>שלבו "סטופ" בזמן משחק - עצרו, בקשו "שב", ורק אז המשיכו</li>
+                    <li>ודאו שהכלב מקבל מספיק שינה - כלב עייף יותר אימפולסיבי</li>
+                </ul>
+
+                <div class="problem-warning">
+                    <h4>⚠️ מתי לפנות לעזרה מקצועית?</h4>
+                    <p>
+                        פנו לעזרה אם חוסר שליטה בדחפים מוביל למצבים מסוכנים (בריחות לכביש, התנפלות על כלבים), אם הכלב בוגר מעל גיל 3 ועדיין אינו מסוגל לוויסות בסיסי, אם ההיפראקטיביות פוגעת באיכות החיים של הכלב ושל המשפחה, או אם אתם חושדים ב-ADHD כלבי (מצב שמחייב הערכה וטרינרית). מאלף מקצועי יכול לבנות תוכנית מובנית לפיתוח שליטה עצמית.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section">
+        <div class="container">
+            <div class="cta-banner">
+                <h2>צריכים עזרה מקצועית? AllDog Center כאן בשבילכם</h2>
+                <p>צוות המומחים שלנו כולל מאלפים מוסמכים, התנהגותנים וטרינריים ומטפלים רגשיים לבעלי חיים. נשמח לעזור לכם ולכלב שלכם לחיות חיים טובים יותר יחד.</p>
+                <a href="contact.html" class="btn">צרו קשר עכשיו</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="section related-articles">
+        <div class="container">
+            <h2>מאמרים קשורים שיעניינו אתכם</h2>
+            <div class="related-grid">
+                <a href="training.html" class="related-card">
+                    <span class="related-icon">🎓</span>
+                    <h3>מדריך אילוף כלבים</h3>
+                    <p>שיטות אילוף מבוססות חיזוק חיובי, פקודות בסיס, ואילוף מתקדם לכל הגילאים</p>
+                </a>
+                <a href="breeds.html" class="related-card">
+                    <span class="related-icon">🐕</span>
+                    <h3>אנציקלופדיית גזעי כלבים</h3>
+                    <p>הכירו את המאפיינים, הנטיות וצרכי הגזע שלכם - מפתח להבנת ההתנהגות</p>
+                </a>
+                <a href="care.html" class="related-card">
+                    <span class="related-icon">❤️</span>
+                    <h3>טיפול בכלבים</h3>
+                    <p>תזונה נכונה, פעילות גופנית, טיפוח ובריאות - הבסיס להתנהגות מאוזנת</p>
+                </a>
+                <a href="faq.html" class="related-card">
+                    <span class="related-icon">❓</span>
+                    <h3>שאלות נפוצות</h3>
+                    <p>תשובות מקצועיות לשאלות הנפוצות ביותר של בעלי כלבים</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🐾</span>
+                    <span class="footer-logo">AllDog</span>
+                    <p data-i18n="footer_desc">המקור המהימן שלכם למידע על כלבים</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_nav">ניווט</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">דף הבית</a></li>
+                        <li><a href="breeds.html" data-i18n="nav_breeds">גזעי כלבים</a></li>
+                        <li><a href="care.html" data-i18n="nav_care">טיפול בכלבים</a></li>
+                        <li><a href="faq.html" data-i18n="nav_faq">שאלות נפוצות</a></li>
+                        <li><a href="blog.html" data-i18n="nav_blog">בלוג</a></li>
+                        <li><a href="gallery.html" data-i18n="nav_gallery">גלריה</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">צור קשר</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">&copy; 2026 AllDog. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

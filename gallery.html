@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllDog - גלריה</title>
+    <meta name="description" content="גלריית תמונות של כלבים - כלבים גדולים, בינוניים, קטנים וגורים. תמונות מרהיבות של הגזעים הפופולריים ביותר.">
+    <meta name="keywords" content="תמונות כלבים, גלריית כלבים, תמונות גורים, כלבים חמודים">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.alldog.co.il/gallery.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.alldog.co.il/gallery.html">
+    <meta property="og:title" content="AllDog - גלריית תמונות כלבים">
+    <meta property="og:description" content="תמונות מרהיבות של כלבים מכל הסוגים והגדלים.">
+    <meta property="og:image" content="https://www.alldog.co.il/images/og-image.jpg">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="AllDog">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AllDog - גלריית תמונות כלבים">
+    <meta name="twitter:description" content="תמונות מרהיבות של כלבים מכל הסוגים והגדלים.">
+    <meta name="twitter:image" content="https://www.alldog.co.il/images/og-image.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Poppins:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Schema.org BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "בית",
+                "item": "https://www.alldog.co.il/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "גלריה",
+                "item": "https://www.alldog.co.il/gallery.html"
+            }
+        ]
+    }
+    </script>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo"><span class="logo-icon">🐾</span><span>AllDog</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">בית</a></li>
+                <li>
+                    <a href="#" class="dropdown-toggle" data-i18n="nav_dog_info">מידע על כלבים <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-dropdown">
+                        <li><a href="breeds.html" data-i18n="nav_breeds">גזעי כלבים</a></li>
+                        <li><a href="care.html" data-i18n="nav_care">טיפול בכלבים</a></li>
+                        <li><a href="puppy-guide.html" data-i18n="nav_puppy_guide">מדריך לגורים</a></li>
+                        <li><a href="senior-dogs.html" data-i18n="nav_senior_dogs">כלבים מבוגרים</a></li>
+                        <li><a href="faq.html" data-i18n="nav_faq">שאלות נפוצות</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#" class="dropdown-toggle" data-i18n="nav_training_menu">אילוף <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-dropdown">
+                        <li><a href="training.html" data-i18n="nav_training">מדריך אילוף</a></li>
+                        <li><a href="behavior-problems.html" data-i18n="nav_behavior">בעיות התנהגות</a></li>
+                    </ul>
+                </li>
+                <li><a href="blog.html" data-i18n="nav_blog">בלוג</a></li>
+                <li><a href="gallery.html" data-i18n="nav_gallery">גלריה</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">צור קשר</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language"><span>EN</span></button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" style="margin-top: 70px;">
+        <div class="container">
+            <ol class="breadcrumbs-list">
+                <li><a href="index.html" data-i18n="breadcrumb_home">בית</a></li>
+                <li class="breadcrumbs-separator">/</li>
+                <li class="breadcrumbs-current" data-i18n="breadcrumb_gallery">גלריה</li>
+            </ol>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-i18n="gallery_title">גלריית תמונות</h1>
+            <p data-i18n="gallery_subtitle">תמונות מרהיבות של כלבים מכל הסוגים והגדלים</p>
+        </div>
+    </section>
+
+    <section class="gallery-section section">
+        <div class="container">
+
+            <div class="gallery-filters">
+                <button class="gallery-filter active" data-filter="all" data-i18n="gallery_filter_all">הכל</button>
+                <button class="gallery-filter" data-filter="large" data-i18n="gallery_filter_large">כלבים גדולים</button>
+                <button class="gallery-filter" data-filter="medium" data-i18n="gallery_filter_medium">כלבים בינוניים</button>
+                <button class="gallery-filter" data-filter="small" data-i18n="gallery_filter_small">כלבים קטנים</button>
+                <button class="gallery-filter" data-filter="puppies" data-i18n="gallery_filter_puppies">גורים</button>
+            </div>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item" data-category="large">
+                    <div class="gallery-image-placeholder">🦮</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img1">לברדור רטריבר</h4>
+                        <p data-i18n="gallery_img1_desc">נאמן ושמח תמיד</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="large">
+                    <div class="gallery-image-placeholder">🐕</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img2">גולדן רטריבר</h4>
+                        <p data-i18n="gallery_img2_desc">החבר הכי טוב של המשפחה</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="large">
+                    <div class="gallery-image-placeholder">🐺</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img3">האסקי סיבירי</h4>
+                        <p data-i18n="gallery_img3_desc">יפהפה ואנרגטי</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="large">
+                    <div class="gallery-image-placeholder">🐕‍🦺</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img4">ג'רמן שפרד</h4>
+                        <p data-i18n="gallery_img4_desc">חכם ואמיץ</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="medium">
+                    <div class="gallery-image-placeholder">🐶</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img5">בולדוג אנגלי</h4>
+                        <p data-i18n="gallery_img5_desc">רגוע ומקסים</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="medium">
+                    <div class="gallery-image-placeholder">🐕</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img6">ביגל</h4>
+                        <p data-i18n="gallery_img6_desc">סקרן ועליז</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="medium">
+                    <div class="gallery-image-placeholder">🐩</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img7">פודל סטנדרט</h4>
+                        <p data-i18n="gallery_img7_desc">אלגנטי וחכם</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="small">
+                    <div class="gallery-image-placeholder">🐾</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img8">שיצו</h4>
+                        <p data-i18n="gallery_img8_desc">חמוד ומפונק</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="small">
+                    <div class="gallery-image-placeholder">🐶</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img9">צ'יוואווה</h4>
+                        <p data-i18n="gallery_img9_desc">קטן אך בעל אישיות גדולה</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="puppies">
+                    <div class="gallery-image-placeholder">🐶</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img10">גור לברדור</h4>
+                        <p data-i18n="gallery_img10_desc">חמוד ושובב</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="puppies">
+                    <div class="gallery-image-placeholder">🐕</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img11">גור גולדן</h4>
+                        <p data-i18n="gallery_img11_desc">פלאפי ומתוק</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="puppies">
+                    <div class="gallery-image-placeholder">🐾</div>
+                    <div class="gallery-overlay">
+                        <h4 data-i18n="gallery_img12">גור האסקי</h4>
+                        <p data-i18n="gallery_img12_desc">עיניים כחולות ולב זהב</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container">
+            <h2 class="section-title" data-i18n="related_title">נושאים קשורים</h2>
+            <div class="related-grid">
+                <a href="breeds.html" class="related-card">
+                    <span class="related-icon">🐕</span>
+                    <div>
+                        <h4 data-i18n="related_breeds">גזעי כלבים</h4>
+                        <p data-i18n="related_breeds_desc">מידע על גזעים פופולריים</p>
+                    </div>
+                </a>
+                <a href="care.html" class="related-card">
+                    <span class="related-icon">💊</span>
+                    <div>
+                        <h4 data-i18n="related_care">טיפול בכלבים</h4>
+                        <p data-i18n="related_care_desc">תזונה, טיפוח ובריאות הכלב</p>
+                    </div>
+                </a>
+                <a href="blog.html" class="related-card">
+                    <span class="related-icon">📝</span>
+                    <div>
+                        <h4 data-i18n="related_blog">בלוג</h4>
+                        <p data-i18n="related_blog_desc">מאמרים וטיפים מעולם הכלבים</p>
+                    </div>
+                </a>
+                <a href="puppy-guide.html" class="related-card">
+                    <span class="related-icon">🐶</span>
+                    <div>
+                        <h4 data-i18n="related_puppy">מדריך לגורים</h4>
+                        <p data-i18n="related_puppy_desc">כל מה שצריך לדעת על גורים</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🐾</span>
+                    <span class="footer-logo">AllDog</span>
+                    <p data-i18n="footer_desc">המקור המהימן שלכם למידע מקצועי על כלבים - מבית AllDog Center</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_nav">ניווט מהיר</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">בית</a></li>
+                        <li><a href="training.html" data-i18n="nav_training">מדריך אילוף</a></li>
+                        <li><a href="behavior-problems.html" data-i18n="nav_behavior">בעיות התנהגות</a></li>
+                        <li><a href="breeds.html" data-i18n="nav_breeds">גזעי כלבים</a></li>
+                        <li><a href="care.html" data-i18n="nav_care">טיפול בכלבים</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_resources">משאבים</h4>
+                    <ul>
+                        <li><a href="puppy-guide.html" data-i18n="nav_puppy_guide">מדריך לגורים</a></li>
+                        <li><a href="senior-dogs.html" data-i18n="nav_senior_dogs">כלבים מבוגרים</a></li>
+                        <li><a href="faq.html" data-i18n="nav_faq">שאלות נפוצות</a></li>
+                        <li><a href="blog.html" data-i18n="nav_blog">בלוג</a></li>
+                        <li><a href="gallery.html" data-i18n="nav_gallery">גלריה</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">צור קשר</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">© 2026 AllDog Content Hub. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

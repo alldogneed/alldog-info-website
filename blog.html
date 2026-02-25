@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllDog - בלוג</title>
+    <meta name="description" content="הבלוג של AllDog - מאמרים, טיפים וחדשות מעולם הכלבים. אילוף, תזונה, בריאות, סגנון חיים ועוד.">
+    <meta name="keywords" content="בלוג כלבים, מאמרים כלבים, טיפים לכלבים, אילוף גורים, תזונה טבעית כלבים">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.alldog.co.il/blog.html">
+
+    <meta property="og:type" content="blog">
+    <meta property="og:url" content="https://www.alldog.co.il/blog.html">
+    <meta property="og:title" content="AllDog - בלוג על כלבים">
+    <meta property="og:description" content="מאמרים, טיפים וחדשות מעולם הכלבים.">
+    <meta property="og:image" content="https://www.alldog.co.il/images/og-image.jpg">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="AllDog">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AllDog - בלוג על כלבים">
+    <meta name="twitter:description" content="מאמרים, טיפים וחדשות מעולם הכלבים.">
+    <meta name="twitter:image" content="https://www.alldog.co.il/images/og-image.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Poppins:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Schema.org Blog -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "AllDog Blog",
+        "url": "https://www.alldog.co.il/blog.html",
+        "description": "מאמרים, טיפים וחדשות מעולם הכלבים",
+        "publisher": {
+            "@type": "Organization",
+            "name": "AllDog",
+            "url": "https://www.alldog.co.il"
+        }
+    }
+    </script>
+    <!-- Schema.org BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "בית",
+                "item": "https://www.alldog.co.il/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "בלוג",
+                "item": "https://www.alldog.co.il/blog.html"
+            }
+        ]
+    }
+    </script>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo"><span class="logo-icon">🐾</span><span>AllDog</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">בית</a></li>
+                <li>
+                    <a href="#" class="dropdown-toggle" data-i18n="nav_dog_info">מידע על כלבים <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-dropdown">
+                        <li><a href="breeds.html" data-i18n="nav_breeds">גזעי כלבים</a></li>
+                        <li><a href="care.html" data-i18n="nav_care">טיפול בכלבים</a></li>
+                        <li><a href="puppy-guide.html" data-i18n="nav_puppy_guide">מדריך לגורים</a></li>
+                        <li><a href="senior-dogs.html" data-i18n="nav_senior_dogs">כלבים מבוגרים</a></li>
+                        <li><a href="faq.html" data-i18n="nav_faq">שאלות נפוצות</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#" class="dropdown-toggle" data-i18n="nav_training_menu">אילוף <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-dropdown">
+                        <li><a href="training.html" data-i18n="nav_training">מדריך אילוף</a></li>
+                        <li><a href="behavior-problems.html" data-i18n="nav_behavior">בעיות התנהגות</a></li>
+                    </ul>
+                </li>
+                <li><a href="blog.html" data-i18n="nav_blog">בלוג</a></li>
+                <li><a href="gallery.html" data-i18n="nav_gallery">גלריה</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">צור קשר</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language"><span>EN</span></button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" style="margin-top: 70px;">
+        <div class="container">
+            <ol class="breadcrumbs-list">
+                <li><a href="index.html" data-i18n="breadcrumb_home">בית</a></li>
+                <li class="breadcrumbs-separator">/</li>
+                <li class="breadcrumbs-current" data-i18n="breadcrumb_blog">בלוג</li>
+            </ol>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-i18n="blog_title">הבלוג שלנו</h1>
+            <p data-i18n="blog_subtitle">מאמרים, טיפים וחדשות מעולם הכלבים</p>
+        </div>
+    </section>
+
+    <section class="blog-section section">
+        <div class="container">
+
+            <div class="blog-filters">
+                <button class="blog-filter active" data-filter="all" data-i18n="blog_filter_all">הכל</button>
+                <button class="blog-filter" data-filter="training" data-i18n="blog_tag_training">אילוף</button>
+                <button class="blog-filter" data-filter="nutrition" data-i18n="blog_tag_nutrition">תזונה</button>
+                <button class="blog-filter" data-filter="health" data-i18n="blog_tag_health">בריאות</button>
+                <button class="blog-filter" data-filter="lifestyle" data-i18n="blog_tag_lifestyle">סגנון חיים</button>
+                <button class="blog-filter" data-filter="tips" data-i18n="blog_tag_tips">טיפים</button>
+            </div>
+
+            <div class="blog-grid">
+
+                <article class="blog-card" data-category="training">
+                    <div class="blog-card-image">🐕‍🦺</div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span class="blog-date" data-i18n="blog_date_1">20 פברואר, 2026</span>
+                            <span class="blog-tag" data-i18n="blog_tag_training">אילוף</span>
+                        </div>
+                        <h3 data-i18n="blog_post1_title">5 טיפים לאילוף גורים - המדריך המלא למתחילים</h3>
+                        <p data-i18n="blog_post1_excerpt">אילוף גור כלב יכול להיות מאתגר אך מתגמל. הנה 5 טיפים חיוניים שיעזרו לכם להתחיל נכון: עקביות, חיזוק חיובי, סבלנות, שגרה קבועה, וסוציאליזציה מוקדמת.</p>
+                        <span class="blog-read-more" data-i18n="blog_read_more">קרא עוד →</span>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="nutrition">
+                    <div class="blog-card-image">🥗</div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span class="blog-date" data-i18n="blog_date_2">15 פברואר, 2026</span>
+                            <span class="blog-tag" data-i18n="blog_tag_nutrition">תזונה</span>
+                        </div>
+                        <h3 data-i18n="blog_post2_title">תזונה טבעית לכלבים - האם זה מתאים לכלב שלכם?</h3>
+                        <p data-i18n="blog_post2_excerpt">יותר ויותר בעלי כלבים עוברים לתזונה טבעית (BARF). במאמר הזה נסביר את היתרונות והחסרונות, מה כדאי לכלול בתפריט, ואילו דברים חשוב להיזהר מהם.</p>
+                        <span class="blog-read-more" data-i18n="blog_read_more">קרא עוד →</span>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="health">
+                    <div class="blog-card-image">🏥</div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span class="blog-date" data-i18n="blog_date_3">10 פברואר, 2026</span>
+                            <span class="blog-tag" data-i18n="blog_tag_health">בריאות</span>
+                        </div>
+                        <h3 data-i18n="blog_post3_title">סימני אזהרה: מתי לקחת את הכלב לוטרינר בדחיפות</h3>
+                        <p data-i18n="blog_post3_excerpt">חשוב לזהות את הסימנים שמעידים על מצב חירום רפואי: קשיי נשימה, שלשול דמי, חוסר אכילה ממושך, התנפחות בטן פתאומית, ועוד. אל תחכו - פנו מיד לוטרינר.</p>
+                        <span class="blog-read-more" data-i18n="blog_read_more">קרא עוד →</span>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="lifestyle">
+                    <div class="blog-card-image">🧸</div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span class="blog-date" data-i18n="blog_date_4">5 פברואר, 2026</span>
+                            <span class="blog-tag" data-i18n="blog_tag_lifestyle">סגנון חיים</span>
+                        </div>
+                        <h3 data-i18n="blog_post4_title">הצעצועים הכי טובים לכלבים ב-2026</h3>
+                        <p data-i18n="blog_post4_excerpt">סקירה של הצעצועים האינטראקטיביים, צעצועי לעיסה, ומשחקי חשיבה הפופולריים ביותר. מצאנו את האפשרויות הטובות ביותר לכל סוג כלב ותקציב.</p>
+                        <span class="blog-read-more" data-i18n="blog_read_more">קרא עוד →</span>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="tips">
+                    <div class="blog-card-image">☀️</div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span class="blog-date" data-i18n="blog_date_5">1 פברואר, 2026</span>
+                            <span class="blog-tag" data-i18n="blog_tag_tips">טיפים</span>
+                        </div>
+                        <h3 data-i18n="blog_post5_title">איך לשמור על הכלב בטוח בקיץ הישראלי</h3>
+                        <p data-i18n="blog_post5_excerpt">הקיץ בישראל מציב אתגרים ייחודיים לבעלי כלבים. טיפים לטיולים בטוחים, מניעת מכת חום, הגנה על כפות הרגליים מאספלט חם, ושמירה על הידרציה.</p>
+                        <span class="blog-read-more" data-i18n="blog_read_more">קרא עוד →</span>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="lifestyle">
+                    <div class="blog-card-image">✈️</div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span class="blog-date" data-i18n="blog_date_6">25 ינואר, 2026</span>
+                            <span class="blog-tag" data-i18n="blog_tag_lifestyle">סגנון חיים</span>
+                        </div>
+                        <h3 data-i18n="blog_post6_title">טיסה עם כלב - כל מה שצריך לדעת</h3>
+                        <p data-i18n="blog_post6_excerpt">מתכננים לטוס עם הכלב? מדריך מקיף שמכסה את כל מה שצריך: דרישות חברות תעופה, מסמכים נדרשים, הכנת הכלב לטיסה, ובחירת כלוב מתאים.</p>
+                        <span class="blog-read-more" data-i18n="blog_read_more">קרא עוד →</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container">
+            <h2 class="section-title" data-i18n="related_title">נושאים קשורים</h2>
+            <div class="related-grid">
+                <a href="training.html" class="related-card">
+                    <span class="related-icon">🎓</span>
+                    <div>
+                        <h4 data-i18n="related_training">מדריך אילוף</h4>
+                        <p data-i18n="related_training_desc">כל מה שצריך לדעת על אילוף כלבים</p>
+                    </div>
+                </a>
+                <a href="behavior-problems.html" class="related-card">
+                    <span class="related-icon">🐾</span>
+                    <div>
+                        <h4 data-i18n="related_behavior">בעיות התנהגות</h4>
+                        <p data-i18n="related_behavior_desc">פתרונות ל-11 בעיות נפוצות</p>
+                    </div>
+                </a>
+                <a href="care.html" class="related-card">
+                    <span class="related-icon">💊</span>
+                    <div>
+                        <h4 data-i18n="related_care">טיפול בכלבים</h4>
+                        <p data-i18n="related_care_desc">תזונה, טיפוח ובריאות הכלב</p>
+                    </div>
+                </a>
+                <a href="faq.html" class="related-card">
+                    <span class="related-icon">❓</span>
+                    <div>
+                        <h4 data-i18n="related_faq">שאלות נפוצות</h4>
+                        <p data-i18n="related_faq_desc">תשובות לשאלות הנפוצות ביותר</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🐾</span>
+                    <span class="footer-logo">AllDog</span>
+                    <p data-i18n="footer_desc">המקור המהימן שלכם למידע מקצועי על כלבים - מבית AllDog Center</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_nav">ניווט מהיר</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">בית</a></li>
+                        <li><a href="training.html" data-i18n="nav_training">מדריך אילוף</a></li>
+                        <li><a href="behavior-problems.html" data-i18n="nav_behavior">בעיות התנהגות</a></li>
+                        <li><a href="breeds.html" data-i18n="nav_breeds">גזעי כלבים</a></li>
+                        <li><a href="care.html" data-i18n="nav_care">טיפול בכלבים</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_resources">משאבים</h4>
+                    <ul>
+                        <li><a href="puppy-guide.html" data-i18n="nav_puppy_guide">מדריך לגורים</a></li>
+                        <li><a href="senior-dogs.html" data-i18n="nav_senior_dogs">כלבים מבוגרים</a></li>
+                        <li><a href="faq.html" data-i18n="nav_faq">שאלות נפוצות</a></li>
+                        <li><a href="blog.html" data-i18n="nav_blog">בלוג</a></li>
+                        <li><a href="gallery.html" data-i18n="nav_gallery">גלריה</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">צור קשר</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">© 2026 AllDog Content Hub. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
